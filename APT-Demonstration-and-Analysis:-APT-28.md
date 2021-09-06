@@ -17,3 +17,5 @@ Updated version of a malware known as SOURFACE, is a backdoor that communicates 
 ## OLDBAIT
 
 A credential harvester that hides itself in an unsuspecting directory and collects credentials from web browsers and email clients. Utilizes email and http to send out the data it collects. 
+
+I also intend to investigate their methodology and attack cycles. 
