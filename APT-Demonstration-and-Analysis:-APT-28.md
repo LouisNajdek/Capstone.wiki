@@ -4,11 +4,11 @@ The focus of this project will be researching, analyzing, and demonstrating some
 
 # Overview 
 
-The Tsar team is an advanced persistent threat suspected to be operating in Russia. They work to capture intelligence regarding defense and geopolitical issues, leading to the belief that they are funded by the Russian government. They utilize several forms of malware that I would be researching and trying to eventually demonstrate within this project. 
+The Tsar team is an advanced persistent threat suspected to be operating in Russia. They work to capture intelligence regarding defense and geopolitical issues, leading to the belief that they are funded by the Russian government. They utilize several forms of malware that I would be researching and trying to eventually demonstrate within this project. The group has been documented by the organization Fireeye, which is where I will be getting much of the initial information.
 
 # Topic Description
 
-APT 28 Malware that I intend to investigate are:
+I intend to investigate the organizations practices and attack cycles. APT 28 Malware that I intend to investigate are:
 
 ## Coreshell
 
@@ -18,4 +18,3 @@ Updated version of a malware known as SOURFACE, is a backdoor that communicates 
 
 A credential harvester that hides itself in an unsuspecting directory and collects credentials from web browsers and email clients. Utilizes email and http to send out the data it collects. 
 
-I also intend to investigate their methodology and attack cycles. 
