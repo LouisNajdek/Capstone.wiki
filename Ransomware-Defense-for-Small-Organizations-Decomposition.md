@@ -1,0 +1,1 @@
+![Mindmap](https://i.imgur.com/xNO760c.png)
