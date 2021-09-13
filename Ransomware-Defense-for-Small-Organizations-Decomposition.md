@@ -1,5 +1,8 @@
 ![Mindmap](https://i.imgur.com/xNO760c.png)
 
+# Ransomware Defense for Small Organizations Project Outline
+
+
 ## **Ransomware Technical Demonstration**
 
 ### Construct Testing Environment
@@ -25,7 +28,7 @@ Group members will need user accounts to access the virtual resources
 
 ***
 
-# Ransomware Prevention Plan
+## Ransomware Prevention Plan
 
 There will be a plan created for preventing Ransomware attacks and mitigating damage. Within this plan we will also have to create guidelines for
 
