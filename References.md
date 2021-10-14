@@ -6,3 +6,7 @@
 | | Goes over Ransomware's attack methodology in depth, as well as detection techniques. |
 |3 | [Don’t Cry Out Loud: The DearCry Ransomware Technical Analysis](https://labs.vipre.com/dont-cry-out-loud-the-dearcry-ransomware-technical-analysis/) |
 | | Provides technical analysis of the making on the DearCry ransomware, gives valuable insight to how ransomware functions |
+| 4 | https://www.ic3.gov/Media/News/2021/210823.pdf
+| | FBI release on Ransomware indicators of compromise associated with group OnePercent
+|5| https://resources.infosecinstitute.com/certification/security-how-to-identify-indicators-of-compromise-and-differentiate-different-types-of-malware/
+| | How to identify IOCs for common malware 
