@@ -12,8 +12,20 @@ You should have a detailed write-up on the outcomes of your project
 
 ## Deliverable Statement
 
-This sprint was spent recalibrating our goals for the upcoming semester. We met as a group and with Joe Williams to form a complete trajectory for the execution of this project. This included research goals, our further communication with the Leahy Center, and 
+This sprint was spent recalibrating our goals for the upcoming semester. We met as a group and with Joe Williams to form a complete trajectory for the execution of this project. This included research goals, our further communication with the Leahy Center, and further structuring our project. 
+
+
 ## Objectives
 
-## References
+* Communicate the project to Joe Williams and get his input on any changes and his desired outcome for the project
+
+* Determine what VM's we will be using and what software will be running on them.
+
+* Plan out the rest of the semester and consolidate our research. 
+
+* Perform further research into Ransomware
+
+## Sources
+
+## Project Board
 
