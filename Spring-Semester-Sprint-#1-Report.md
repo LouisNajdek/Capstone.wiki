@@ -9,3 +9,11 @@ Link to your GitHub Project Board (see below)
 Sprint Documentation pages:
 You should have detailed documentation and write-ups for the tasks you completed during the project
 You should have a detailed write-up on the outcomes of your project
+
+## Deliverable Statement
+
+This sprint was spent recalibrating our goals for the upcoming semester. We met as a group and with Joe Williams to form a complete trajectory for the execution of this project. This included research goals, our further communication with the Leahy Center, and 
+## Objectives
+
+## References
+
