@@ -1,3 +1,5 @@
+## [Video Demonstration](https://drive.google.com/file/d/1UFOo2LGH4OT5ezlEw5VWqi05i5sHVidv/view?usp=sharing)
+
 ## Deliverable Statement
 
 This sprint was spent recalibrating our goals for the upcoming semester. We met as a group and with Joe Williams to form a complete trajectory for the execution of this project. This included research goals, our further communication with the Leahy Center, and further structuring our project. 
