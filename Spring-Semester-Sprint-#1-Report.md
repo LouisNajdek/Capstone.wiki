@@ -15,11 +15,9 @@ This sprint was spent recalibrating our goals for the upcoming semester. We met 
 
 ## Sources
 
-https://www.fastcompany.com/90686443/six-steps-to-a-ransomware-response-plan
+[Source Github Page](https://github.com/LouisNajdek/Capstone/wiki/References)
 
-https://www.ibm.com/downloads/cas/EV6NAQR4
-
-https://docs.google.com/document/d/1Yzhk5IUwWh-M9Woid-pnMNJZvBcTiRdxYeCVfAgfIDU/edit
+[Consolidated Research Document](https://docs.google.com/document/d/1Yzhk5IUwWh-M9Woid-pnMNJZvBcTiRdxYeCVfAgfIDU/edit)
 
 ## Project Board
 
