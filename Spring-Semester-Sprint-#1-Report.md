@@ -35,3 +35,8 @@ https://docs.google.com/document/d/1Yzhk5IUwWh-M9Woid-pnMNJZvBcTiRdxYeCVfAgfIDU/
 
 ## Project Board
 
+[Task: Gathering Data/research for consolidation](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/45)
+
+[Schedule meeting with Leahy Center](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/47)
+
+[Meeting Results](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/48)
