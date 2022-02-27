@@ -10,3 +10,10 @@
 | | FBI release on Ransomware indicators of compromise associated with group OnePercent
 |5| https://resources.infosecinstitute.com/certification/security-how-to-identify-indicators-of-compromise-and-differentiate-different-types-of-malware/
 | | How to identify IOCs for common malware 
+|6| https://www.fastcompany.com/90686443/six-steps-to-a-ransomware-response-plan
+| | Steps to a Ransomware response plan
+|7| https://www.ibm.com/downloads/cas/EV6NAQR4
+| | Further reading by IBM on Ransomware response
+
+
+
