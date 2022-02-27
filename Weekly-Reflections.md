@@ -1,13 +1,13 @@
-Week 2 Reflection 1/30/22:
+### Week 2 Reflection 1/30/22:
 
 This week we had team meeting where the four of us discussed what our exact goal should be for this upcoming sprint. Our goals were to speak with Joe Williams, as well as develop an outline for the our videos. We believe that it will be a better method to first develop the outline then fill it in with the information and research that we need. Our other goal is to decide exactly what testing environment is needed so we can request it from the Leahy center. We have a rough idea, but we want to iron out a full request detailing the software we will be using, what tests will be conducted, and what information we hope to gain in order for the leahy center to have full transparency with us. 
 
-Week 3 Reflection 2/6/22:
+### Week 3 Reflection 2/6/22:
 Meeting with Joe Williams was scheduled for the following week, I performed little work otherwise for the project beyond our group meeting for that week where we worked out what kind of discussion we wanted to have with Joe Williams. Performed some research on existing organization's ransomware response plans and thought further about what should be emphasized in the System Administrator video. 
 
-Week 4 Reflection 2/13/22:
+### Week 4 Reflection 2/13/22:
 We had our meeting with Joe Williams on 2/11/22, where Joe gave us the following takeaways: He liked the two videos idea, wanted us to create a powerpoint/word document as well to go with the video. I updated the Kanban task regarding this meeting containing the full briefing of our meeting. 
 
-Week 5 Reflection 2/20/22:
+### Week 5 Reflection 2/20/22:
 
 Further research consolidation was performed on the group document, as well as some research into the video drafts. Created a sample phishing email demonstration to pitch to the group for the End-User video which we ended up agreeing on at our meeting, visual for that can be seen in the End-User document. 
