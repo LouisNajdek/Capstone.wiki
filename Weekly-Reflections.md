@@ -11,3 +11,7 @@ We had our meeting with Joe Williams on 2/11/22, where Joe gave us the following
 ### Week 5 Reflection 2/20/22:
 
 Further research consolidation was performed on the group document, as well as some research into the video drafts. Created a sample phishing email demonstration to pitch to the group for the End-User video which we ended up agreeing on at our meeting, visual for that can be seen in the End-User document. 
+
+### Week 6 Reflection 2/28/22:
+
+Further work was performed on the video draft, as well as a group meeting where we ironed out some important information. Will be making the preparation to obtain a basic audio kit as well as a camera from Rental House in order to produce the video guides. 
