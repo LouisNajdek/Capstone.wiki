@@ -14,4 +14,4 @@ Further research consolidation was performed on the group document, as well as s
 
 ### Week 6 Reflection 2/28/22:
 
-Further work was performed on the video draft, as well as a group meeting where we ironed out some important information. Will be making the preparation to obtain a basic audio kit as well as a camera from Rental House in order to produce the video guides. 
+Further work was performed on the video draft, as well as a group meeting where we ironed out some important information. Will be making the preparation to obtain a basic audio kit as well as a camera from Rental House in order to produce the video guides. Will be edited with Davinci Resolve's most recent version.
