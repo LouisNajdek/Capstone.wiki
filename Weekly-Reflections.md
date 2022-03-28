@@ -16,6 +16,14 @@ Further research consolidation was performed on the group document, as well as s
 
 Further work was performed on the video draft, as well as a group meeting where we ironed out some important information. Will be making the preparation to obtain a basic audio kit as well as a camera from Rental House in order to produce the video guides. Will be edited with Davinci Resolve's most recent version.
 
-### Week 7 Reflection 3/27/22:
+### Week 7 Reflection 2/27/22:
 
 Bettered the organization of my github by creating a Kanban board and tasks within it. Worked further on the end user video guide to the point of it being ready for production. System Administrator guide still needs work. Will be creating the VM's at Leahy on Monday.
+
+### Week 8 Reflection 3/13/22
+
+This week we met and furthered our work on the drafts of the project. The Virtual Machines for demonstrations were created and ready for use, and we have set up VPN accounts for our group. 
+
+### Week 9 Reflection 3/28/2022
+
+I rented the audio kit from production house to record lines for the project, which has been an ongoing process since the Thursday. I began forming the video in the editing software Davinci Resolve. This has taken up my time working this week. 
