@@ -1,1 +1,4 @@
-Research on Cryptolocker
+https://nakedsecurity.sophos.com/2013/10/12/destructive-malware-cryptolocker-on-the-loose/
+
+https://www.youtube.com/watch?v=Gz2kmmsMpMI
+
