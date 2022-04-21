@@ -14,3 +14,5 @@ The focus of this sprint is creation of the end user guide and drafting the syst
 ### Discrete tasks
 
 I will be working on obtaining the sound equipment and editing the video. 
+
+Perform individual research into Cryptolocker
