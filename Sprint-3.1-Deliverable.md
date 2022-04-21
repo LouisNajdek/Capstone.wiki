@@ -11,6 +11,6 @@ The focus of this sprint is creation of the end user guide and drafting the syst
 
 * Work on editing video
 
-Discrete tasks
+### Discrete tasks
 
 I will be working on obtaining the sound equipment and editing the video. 
