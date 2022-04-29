@@ -27,3 +27,23 @@ This week we met and furthered our work on the drafts of the project. The Virtua
 ### Week 9 Reflection 3/28/2022
 
 I rented the audio kit from production house to record lines for the project, which has been an ongoing process since the Thursday. I began forming the video in the editing software Davinci Resolve. This has taken up my time working this week. 
+
+### Week 10
+
+The audio was compiled into the video, which was then edited to a completed draft state. The team meeting went over our upcoming plans for the ransomware testing for the individual research portion.
+
+### Week 11
+
+The video was sent to Joe Williams as a draft and we awaited his response. The system administrator video is what we began work on compiling.
+
+### Week 12
+
+Joe Williams gave his approval to the video, and we began work on adding final touches. Audio was recorded for the system administrator video. 
+
+### Week 13
+
+We performed testing on the virtual machines with Wannacry, taking steps to prepare a snapshot and disconnect it from the network. 
+
+### Week 14
+
+Final additions were made to the sysadmin video, and we worked on the final power point presentation as well as wrapping up any remaining tasks. Still must complete the power point and github clean up.
