@@ -8,10 +8,15 @@ Make final adjustments to End User Guide
 
 Finish production of System Administrator Guide
 
+https://github.com/LouisNajdek/Capstone/issues/11
+
 Complete individual research 
+
+https://github.com/LouisNajdek/Capstone/issues/10
 
 Prepare final capstone presentation
 
+https://github.com/LouisNajdek/Capstone/issues/12
 
 ### Discrete Tasks
 
