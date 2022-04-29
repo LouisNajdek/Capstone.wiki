@@ -38,12 +38,9 @@ The video was sent to Joe Williams as a draft and we awaited his response. The s
 
 ### Week 12
 
-Joe Williams gave his approval to the video, and we began work on adding final touches. Audio was recorded for the system administrator video. 
+Joe Williams gave his approval to the video, and we began work on adding final touches. Audio was recorded for the system administrator video, and steps were taken to begin the testing of Wannacry on the virtual machine. 
 
 ### Week 13
 
 We performed testing on the virtual machines with Wannacry, taking steps to prepare a snapshot and disconnect it from the network. 
-
-### Week 14
-
 Final additions were made to the sysadmin video, and we worked on the final power point presentation as well as wrapping up any remaining tasks. Still must complete the power point and github clean up.
