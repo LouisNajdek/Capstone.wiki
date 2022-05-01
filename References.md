@@ -15,5 +15,6 @@
 |7| https://www.ibm.com/downloads/cas/EV6NAQR4
 | | Further reading by IBM on Ransomware response
 
+### [Cryptolocker Research](https://github.com/LouisNajdek/Capstone/wiki/Cryptolocker-Research-Links)
 
 
