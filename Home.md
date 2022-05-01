@@ -14,9 +14,13 @@ For more information on the purpose of the project, the abstract can be found [h
 ## Design
 
 ***
-### [Design Project #1 Demonstration](https://github.com/LouisNajdek/Capstone/wiki/Design-Project-1---Demonstration)
+### [Concerns and Implications](https://github.com/LouisNajdek/Capstone/wiki/Concerns-and-Implications-1)
 
 ### [Project Decomposition](https://github.com/LouisNajdek/Capstone/wiki/Ransomware-Defense-for-Small-Organizations-Decomposition)
+
+### [Design Project #1 Demonstration](https://github.com/LouisNajdek/Capstone/wiki/Design-Project-1---Demonstration)
+
+
 
 ## Implementation
 
