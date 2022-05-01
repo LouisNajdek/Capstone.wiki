@@ -33,6 +33,10 @@ For more information on the purpose of the project, the abstract can be found [h
 
 ### [Sprint 4 Report](https://github.com/LouisNajdek/Capstone/wiki/Sprint-4.3-Demonstration)
 
+### [Presentation 1](https://docs.google.com/presentation/d/1SxRZBr5F8RlFSxHgjzleacI_a3IW1UGU0ej7xnmYh7k/edit?usp=sharing)
+
+### [Presentation 2](https://docs.google.com/presentation/d/1TCHwMZmXsSyjhNalHJ7lcVghxF0OrATxvuTBL2i-Z6c/edit#slide=id.p)
+
 ***
 
 # [Sources and Research](https://github.com/LouisNajdek/Capstone/wiki/References)
