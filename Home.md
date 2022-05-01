@@ -35,6 +35,6 @@ For more information on the purpose of the project, the abstract can be found [h
 
 ***
 
-### [Sources and Research](https://github.com/LouisNajdek/Capstone/wiki/References)
+# [Sources and Research](https://github.com/LouisNajdek/Capstone/wiki/References)
 
 
