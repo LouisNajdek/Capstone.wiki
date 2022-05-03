@@ -37,6 +37,9 @@ For more information on the purpose of the project, the abstract can be found [h
 
 ### [Presentation 2](https://docs.google.com/presentation/d/1TCHwMZmXsSyjhNalHJ7lcVghxF0OrATxvuTBL2i-Z6c/edit#slide=id.p)
 
+### [SysAdmin Video](https://drive.google.com/file/d/1p8Cki42967x74SjcYB9yxuZi6sE9-9Xn/view?usp=sharing)
+
+### [End User Guide](https://drive.google.com/file/d/1hwCGFDI7Wd-wSPcV4dcJOFK2p-XQ7ls-/view?usp=sharing)
 ***
 
 # [Sources and Research](https://github.com/LouisNajdek/Capstone/wiki/References)
