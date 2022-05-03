@@ -33,13 +33,13 @@ For more information on the purpose of the project, the abstract can be found [h
 
 ### [Sprint 4 Report](https://github.com/LouisNajdek/Capstone/wiki/Sprint-4.3-Demonstration)
 
-### [Presentation 1](https://docs.google.com/presentation/d/1SxRZBr5F8RlFSxHgjzleacI_a3IW1UGU0ej7xnmYh7k/edit?usp=sharing)
+### [Presentation 1: Enduser](https://docs.google.com/presentation/d/1SxRZBr5F8RlFSxHgjzleacI_a3IW1UGU0ej7xnmYh7k/edit?usp=sharing)
 
-### [Presentation 2](https://docs.google.com/presentation/d/1TCHwMZmXsSyjhNalHJ7lcVghxF0OrATxvuTBL2i-Z6c/edit#slide=id.p)
+### [Presentation 2: Sysadmin](https://docs.google.com/presentation/d/1TCHwMZmXsSyjhNalHJ7lcVghxF0OrATxvuTBL2i-Z6c/edit#slide=id.p)
 
 ### [SysAdmin Video](https://drive.google.com/file/d/1p8Cki42967x74SjcYB9yxuZi6sE9-9Xn/view?usp=sharing)
 
-### [End User Guide](https://drive.google.com/file/d/1hwCGFDI7Wd-wSPcV4dcJOFK2p-XQ7ls-/view?usp=sharing)
+### [End User Video](https://drive.google.com/file/d/1hwCGFDI7Wd-wSPcV4dcJOFK2p-XQ7ls-/view?usp=sharing)
 ***
 
 # [Sources and Research](https://github.com/LouisNajdek/Capstone/wiki/References)
